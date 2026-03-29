@@ -1,0 +1,181 @@
+{
+  "startTime": "2026-03-29T11:07:51.659Z",
+  "endTime": "2026-03-29T11:08:53.194Z",
+  "userAgents": [
+    "Chrome 146.0.0.0 / Tahoe 26"
+  ],
+  "passed": 14,
+  "total": 14,
+  "skipped": 0,
+  "fixtures": [
+    {
+      "name": "Cart Negative",
+      "path": "/Users/devo/TestCafe/saucedemo-clean-framework/tests/cart/negative/cartNegative.test.js",
+      "meta": {},
+      "tests": [
+        {
+          "name": "Remove tanpa item",
+          "meta": {},
+          "errs": [],
+          "durationMs": 5096,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Checkout tanpa item",
+          "meta": {},
+          "errs": [],
+          "durationMs": 3874,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "name": "Cart Positive",
+      "path": "/Users/devo/TestCafe/saucedemo-clean-framework/tests/cart/positive/cartPositive.test.js",
+      "meta": {},
+      "tests": [
+        {
+          "name": "Add item ke cart",
+          "meta": {},
+          "errs": [],
+          "durationMs": 3773,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "name": "Checkout Negative",
+      "path": "/Users/devo/TestCafe/saucedemo-clean-framework/tests/checkout/negative/checkoutNegative.test.js",
+      "meta": {},
+      "tests": [
+        {
+          "name": "Missing all fields",
+          "meta": {},
+          "errs": [],
+          "durationMs": 3984,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Missing first name",
+          "meta": {},
+          "errs": [],
+          "durationMs": 4248,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Missing last name",
+          "meta": {},
+          "errs": [],
+          "durationMs": 4104,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Missing postal code",
+          "meta": {},
+          "errs": [],
+          "durationMs": 4685,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Zip invalid (tetap lolos)",
+          "meta": {},
+          "errs": [],
+          "durationMs": 4252,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "name": "Checkout Positive",
+      "path": "/Users/devo/TestCafe/saucedemo-clean-framework/tests/checkout/positive/checkoutPositive.test.js",
+      "meta": {},
+      "tests": [
+        {
+          "name": "Checkout sukses",
+          "meta": {},
+          "errs": [],
+          "durationMs": 4454,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "name": "Login Negative",
+      "path": "/Users/devo/TestCafe/saucedemo-clean-framework/tests/login/negative/loginNegative.test.js",
+      "meta": {},
+      "tests": [
+        {
+          "name": "Username kosong",
+          "meta": {},
+          "errs": [],
+          "durationMs": 2537,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Password kosong",
+          "meta": {},
+          "errs": [],
+          "durationMs": 2541,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Credential salah",
+          "meta": {},
+          "errs": [],
+          "durationMs": 5776,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        },
+        {
+          "name": "Locked user",
+          "meta": {},
+          "errs": [],
+          "durationMs": 6016,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "name": "Login Positive",
+      "path": "/Users/devo/TestCafe/saucedemo-clean-framework/tests/login/positive/loginPositive.test.js",
+      "meta": {},
+      "tests": [
+        {
+          "name": "Login valid",
+          "meta": {},
+          "errs": [],
+          "durationMs": 3206,
+          "unstable": false,
+          "screenshotPath": null,
+          "skipped": false
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
